@@ -2,7 +2,7 @@
 
 ## Registro de ideia — 23/12/2026
 
-Proposta discutida com Axel. Nome técnico do repositório mantido; nome comercial do bot/site a definir. Não há decisão de iniciar desenvolvimento, contratar hospedagem ou publicar o produto ainda.
+Proposta discutida com Axel. Nome técnico do repositório mantido; nome comercial do bot/site a definir. Sugestões provisórias de Axel: Agenda e Lembrete, ou nome relacionado que transmita facilidade, seja curto, memorável, tenha identidade própria e faça sentido para o profissional e o cliente final. Não há nome definitivo nem verificação de disponibilidade de marca. Não há decisão de iniciar desenvolvimento, contratar hospedagem ou publicar o produto ainda.
 
 ### Objetivo e público
 - Agenda online com automação de lembretes pelo WhatsApp, inicialmente para profissionais autônomos de beleza (barbeiros, cabeleireiros, manicures), expansível para outros serviços por agendamento.
@@ -34,6 +34,7 @@ Proposta discutida com Axel. Nome técnico do repositório mantido; nome comerci
 - Não definidos: valores da assinatura, tamanho dos pacotes, provedor de pagamentos, número de demonstrações e hospedagem. Testar primeiro; sem gasto assumido.
 
 ### Evolução posterior (ideias, não escopo inicial)
+- Aplicativo móvel somente quando houver recursos, tempo e retorno comercial comprovado; site e WhatsApp primeiro. A meta a longo prazo é reduzir trabalho manual, manter o serviço sustentável e útil aos pequenos empreendedores.
 - Mensagem de retorno por intervalo sem visita, configurável por procedimento/nicho, modelos sugeridos, edição e pré-visualização. Essas mensagens podem ser marketing, exigem autorização própria, aprovação de modelo e custo separado; nunca confundir com lembrete de reserva.
 - E-mail opcional para lembretes e documentos; automação de pagamentos e extras; nome comercial e identidade visual ainda a decidir.
 
